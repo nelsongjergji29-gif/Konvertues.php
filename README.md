@@ -1,24 +1,26 @@
-# 💱 Konvertues Monedhash
+# Konvertues Monedhash në Lek 🇦🇱
 
-Një aplikacion i thjeshtë dhe i shpejtë për konvertimin e monedhave nga një valutë në tjetrën, duke përdorur kurset më të fundit të këmbimit.
+Një faqe e thjeshtë në **PHP** për të konvertuar disa monedha të huaja në **Lek shqiptar**.
 
-## 🚀 Funksionalitetet
+## 🔧 Funksionalitete
+- Zgjedhje midis monedhave: **Euro (EUR)**, **Dollar (USD)**, **Paund (GBP)**, **Frang Zvicerane (CHF)**
+- Vendos manualisht kursin e këmbimit
+- Llogarit automatikisht shumën në Lek
 
-- Konvertim i menjëhershëm midis monedhave të ndryshme
-- Mbështetje për mbi 150 valuta botërore
-- Marrja e kurseve të këmbimit në kohë reale nga API të besueshme
-- Ndërfaqe e thjeshtë dhe intuitive për përdoruesin
-- Mbështetje për gjuhën shqipe
+## 🧮 Përdorimi
+1. Hap `konvertues.php` në një server lokal (p.sh. XAMPP, Laragon, WAMP).
+2. Zgjidh monedhën që dëshiron të konvertosh.
+3. Fut shumën dhe kursin aktual të këmbimit.
+4. Kliko “Konverto”.
+5. Rezultati do të shfaqet menjëherë poshtë formës.
 
-## 🛠️ Teknologjitë e përdorura
+## 📁 Kërkesa
+- PHP 7.0 ose më i lartë
+- Shfletues modern
 
-- Frontend: HTML, CSS, JavaScript / React / Vue (sipas zgjedhjes)
-- Backend: Node.js / Python / PHP (sipas zgjedhjes)
-- API: [ExchangeRate API](https://www.exchangerate-api.com/) / [Open Exchange Rates](https://openexchangerates.org/)
+## 💡 Shembull
+Nëse 1 Euro = 100 Lek dhe fut:
+- Shuma = `50`
+- Kursi = `100`
 
-## 📦 Instalimi
-
-```bash
-git clone https://github.com/emri-yt/KonvertuesMonedhash.git
-cd KonvertuesMonedhash
-npm install  # ose pip install -r requirements.txt
+Rezultati do të jetë:
